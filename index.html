@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trendy Accessories Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>✨ Trendy Accessories ✨</h1>
+    <div class="cart-container">
+      <button id="cart-btn" onclick="toggleCart()">🛒 Cart (<span id="cart-count">0</span>)</button>
+      <div id="cart-dropdown" class="cart-dropdown hidden">
+        <div id="cart-items"></div>
+        <div class="cart-footer">
+          <p><strong>Total:</strong> ₹<span id="cart-total">0.00</span></p>
+          <button id="clear-cart">Clear Cart</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Product Section -->
+  <main>
+    <div class="product-grid">
+
+      <!-- Luxury Watch -->
+      <div class="product-card"
+           data-name="Luxury Watch"
+           data-price="14999"
+           data-img="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80" alt="Luxury Watch">
+        <h3>Luxury Watch</h3>
+        <p class="price">₹14,999</p>
+        <input type="number" min="1" value="1" class="quantity">
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+
+    
+
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Trendy Accessories | keep Shopping 💖 </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
